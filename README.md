@@ -30,7 +30,7 @@ Contributions welcome! Please follow the [contributing guidelines](https://githu
 ## Automation and Robotics
 
 * [Fields2Cover](https://github.com/Fields2Cover/Fields2Cover) ⭐ 939 | 🐛 33 | 🌐 C++ | 📅 2026-11-25 - Robust and efficient coverage paths for autonomous agricultural vehicles.
-* [Sowbot](https://github.com/Agroecology-Lab/Sowbot) ⭐ 107 | 🐛 10 | 🌐 Python | 📅 2026-11-27 - Open-hardware seeding and weeding robot for smallholder agroecological farms, with a ROS 2 stack.
+* [Sowbot](https://github.com/Agroecology-Lab/Sowbot) ⭐ 107 | 🐛 10 | 🌐 Python | 📅 2026-11-29 - Open-hardware seeding and weeding robot for smallholder agroecological farms, with a ROS 2 stack.
 * [Feldfreund Dev Kit](https://github.com/zauberzeug/feldfreund_devkit) ⭐ 11 | 🐛 0 | 🌐 Python | 📅 2026-10-23 - Open source development platform for autonomous outdoor robotics and agricultural weeding.
 * [Field Mission Planner](https://github.com/tecelskyyivan-alt/ardu-field-planner) ⭐ 7 | 🐛 24 | 🌐 Python | 📅 2026-11-18 - Open-source spraying route planner for ArduPilot drones (coverage routes around obstacles, MAVLink upload, offline).
 * [Acorn Rover](https://github.com/Twisted-Fields) - precision farming rover, Odrive, Python.
@@ -53,7 +53,7 @@ Contributions welcome! Please follow the [contributing guidelines](https://githu
 
 ## Climate, Environment and Weather
 
-* [iem](https://github.com/akrherz/iem) ⭐ 197 | 🐛 109 | 🌐 Python | 📅 2026-11-28 - Code that makes the Iowa Environmental Mesonet run.
+* [iem](https://github.com/akrherz/iem) ⭐ 197 | 🐛 109 | 🌐 Python | 📅 2026-11-29 - Code that makes the Iowa Environmental Mesonet run.
 * [PyETo](https://github.com/woodcrafty/PyETo) ⭐ 179 | 🐛 5 | 🌐 Python | 📅 2022-08-31 - Python package for calculating reference/potential evapotranspiration (ETo).
 * [pyTSEB](https://github.com/hectornieto/pyTSEB) ⭐ 172 | 🐛 3 | 🌐 Jupyter Notebook | 📅 2026-10-16 - A python two source energy balance model for estimation of evapotranspiration with remote sensing data.
 * [frostline](https://github.com/waldoj/frostline) ⭐ 165 | 🐛 13 | 🌐 HTML | 📅 2026-09-08 - A dataset, API, and python parser for USDA plant hardiness zones.
@@ -124,7 +124,7 @@ Country and location-specific reference data for markets, land records, and grow
 * [Botanica](https://github.com/Michael-A-Kuykendall/botanica) ⭐ 21 | 🐛 0 | 🌐 HTML | 📅 2026-11-01 - Production-ready Rust crate for professional botanical data management with taxonomic hierarchy, cultivation tracking, and Darwin Core compliance.
 * [API-Code-Samples](https://github.com/aWhereAPI/API-Code-Samples) ⭐ 10 | 🐛 0 | 🌐 C# | 📅 2019-01-10 - Contains aWhere's API platform code samples.
 * [Open Agri Common Semantic Model (OCSM)](https://github.com/agstack/OpenAgri-OCSM) ⭐ 8 | 🐛 6 | 🌐 Jupyter Notebook | 📅 2026-11-13 - Ontology reusing existing standards to support semantic interoperability across smart farming solutions.
-* [OperationsCenterAPI-OAuth2-Java-Example](https://github.com/JohnDeere/OperationsCenterAPI-OAuth2-Java-Example) ⭐ 3 | 🐛 6 | 🌐 Java | 📅 2026-11-28 - Java example for the John Deere Operations Center API.
+* [OperationsCenterAPI-OAuth2-Java-Example](https://github.com/JohnDeere/OperationsCenterAPI-OAuth2-Java-Example) ⭐ 3 | 🐛 6 | 🌐 Java | 📅 2026-11-29 - Java example for the John Deere Operations Center API.
 * [OperationsCenterAPI-OAuth2-NodeJS-Example](https://github.com/JohnDeere/OperationsCenterAPI-OAuth2-NodeJS-Example) ⭐ 3 | 🐛 25 | 🌐 JavaScript | 📅 2026-11-25 - Node.js example for the John Deere Operations Center API.
 * [SencropAPI-JavaScript-Client](https://github.com/sencrop/sencrop-js-api-client) ⚠️ Archived - Sencrop API Javascript client implementation. Read and manage Sencrop weather stations.
 * [ClearAg API Examples](https://github.com/DTNClearAg/clearag_api_examples) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2018-10-17 - A collection of code examples using the ClearAg APIs.
@@ -140,14 +140,14 @@ Country and location-specific reference data for markets, land records, and grow
 
 ## Farm Management Systems and Record Keeping
 
-* [HortusFox](https://github.com/danielbrendel/hortusfox-web) ⭐ 1,701 | 🐛 29 | 🌐 PHP | 📅 2026-11-23 - Self-hosted collaborative plant management system with plant records, care tasks, inventory, photos, and a calendar.
-* [farmOS](https://github.com/farmOS/farmOS) ⭐ 1,392 | 🐛 63 | 🌐 PHP | 📅 2026-11-27 - Web-based farm record keeping application built with Drupal and PHP.
+* [HortusFox](https://github.com/danielbrendel/hortusfox-web) ⭐ 1,701 | 🐛 31 | 🌐 PHP | 📅 2026-11-23 - Self-hosted collaborative plant management system with plant records, care tasks, inventory, photos, and a calendar.
+* [farmOS](https://github.com/farmOS/farmOS) ⭐ 1,393 | 🐛 63 | 🌐 PHP | 📅 2026-11-27 - Web-based farm record keeping application built with Drupal and PHP.
 * [Plant-it](https://github.com/MDeLuise/plant-it) ⭐ 1,379 | 🐛 60 | 🌐 Dart | 📅 2026-01-20 - Android gardening companion for logging plant care, keeping photos, and setting reminders.
 * [Tania](https://github.com/usetania/tania-core) ⭐ 827 | 🐛 37 | 🌐 Go | 📅 2026-03-03 - Free and open source farming management system for everyone built with Go and Vue.js.
 * [Ekylibre](https://github.com/ekylibre/ekylibre) ⭐ 497 | 🐛 10 | 🌐 Ruby | 📅 2026-10-25 - Farm management information system for farmers and small enterprises built with Ruby on Rails and PostgreSQL/PostGIS.
 * [LiteFarm](https://github.com/LiteFarmOrg/LiteFarm) ⭐ 255 | 🐛 38 | 🌐 JavaScript | 📅 2026-11-25 - LiteFarm is the world’s first community-led, not-for-profit, Farm management system
 * [Soil Mate](https://github.com/Open-Source-Agriculture/soil_logr) ⭐ 29 | 🐛 7 | 🌐 Dart | 📅 2021-04-05 - Helper app designed to assist the collection of soil data.
-* [GrowerHub](https://github.com/aspinozaxxx-lab/growerhub) ⭐ 7 | 🐛 0 | 🌐 Java | 📅 2026-11-19 - Greenhouse and small-farm management with Zigbee2MQTT monitoring, plant and watering journals, and lighting and irrigation automation.
+* [GrowerHub](https://github.com/aspinozaxxx-lab/growerhub) ⭐ 7 | 🐛 1 | 🌐 Java | 📅 2026-11-29 - Greenhouse and small-farm management with Zigbee2MQTT monitoring, plant and watering journals, and lighting and irrigation automation.
 * [AnimalTrakker](https://gitlab.com/animaltrakker_system/animaltrakker_farm_mobile) - Mobile record keeping for sheep and goat flocks.
 * [DigiAgriApp](https://gitlab.com/digiagriapp/digiagriapp-server) - Field and orchard data management server with sensor and remote-sensing integration.
 * [GrowGood](https://gitlab.com/growgood) - GrowGood is an open-source farm management platform using open standards like ValueFlows and JSON-LD to help track and share interoperable data across agricultural operations and marketplaces.
@@ -156,7 +156,7 @@ Country and location-specific reference data for markets, land records, and grow
 
 ### GIS Resources
 
-* [Awesome GIS](https://github.com/sshuair/awesome-gis) ⭐ 5,643 | 🐛 157 | 📅 2026-07-21 - Awesome GIS is a list collecting abundant GIS related sources.
+* [Awesome GIS](https://github.com/sshuair/awesome-gis) ⭐ 5,644 | 🐛 156 | 📅 2026-07-21 - Awesome GIS is a list collecting abundant GIS related sources.
 
 ### GIS Platforms
 
@@ -165,16 +165,16 @@ Country and location-specific reference data for markets, land records, and grow
 
 ### Shapefiles
 
-* [pyshp](https://github.com/GeospatialPython/pyshp) ⭐ 1,160 | 🐛 9 | 🌐 Python | 📅 2026-11-28 - Reads and writes ESRI Shapefiles in pure Python.
+* [pyshp](https://github.com/GeospatialPython/pyshp) ⭐ 1,160 | 🐛 9 | 🌐 Python | 📅 2026-11-29 - Reads and writes ESRI Shapefiles in pure Python.
 * [rgeo-shapefile](https://github.com/rgeo/rgeo-shapefile) ⭐ 98 | 🐛 3 | 🌐 Ruby | 📅 2024-10-10 - RGeo Shapefile is an optional module for RGeo for reading geospatial data from ESRI shapefiles in Ruby.
 
 ## IoT, Hardware
 
 * [Mycodo](https://github.com/kizniche/Mycodo) ⭐ 3,309 | 🐛 117 | 🌐 Python | 📅 2026-08-03 - Environmental monitoring and regulation for mushrooms, hydroponics and greenhouses.
 * [AgOpenGPS](https://github.com/AgOpenGPS-Official/AgOpenGPS) ⭐ 993 | 🐛 17 | 🌐 C# | 📅 2026-11-14 - Ag precision mapping and section control software.
-* [Farm-Data-Relay-System](https://github.com/timmbogner/Farm-Data-Relay-System) ⭐ 633 | 🐛 7 | 🌐 C | 📅 2026-01-29 - System using ESP-NOW, LoRa, and other protocols to transport sensor data in remote areas without relying on WiFi.
+* [Farm-Data-Relay-System](https://github.com/timmbogner/Farm-Data-Relay-System) ⭐ 634 | 🐛 7 | 🌐 C | 📅 2026-01-29 - System using ESP-NOW, LoRa, and other protocols to transport sensor data in remote areas without relying on WiFi.
 * [OpenSprinkler](https://github.com/OpenSprinkler/OpenSprinkler-Firmware) ⭐ 574 | 🐛 12 | 🌐 C++ | 📅 2026-11-07 - Firmware for the open irrigation controller.
-* [Smart Irrigation](https://github.com/altmenorg/HAsmartirrigation) ⭐ 574 | 🐛 11 | 🌐 Python | 📅 2026-11-27 - Home Assistant integration that schedules irrigation from evapotranspiration.
+* [Smart Irrigation](https://github.com/altmenorg/HAsmartirrigation) ⭐ 574 | 🐛 16 | 🌐 Python | 📅 2026-11-29 - Home Assistant integration that schedules irrigation from evapotranspiration.
 * [OpenWeedLocator](https://github.com/geezacoleman/OpenWeedLocator) ⭐ 512 | 🐛 19 | 🌐 Python | 📅 2026-11-21 - Open Source, low-cost, image-based weed detection device for in-crop and fallow scenarios.
 * [OpenMinder](https://github.com/autogrow/openminder) ⭐ 47 | 🐛 1 | 🌐 Go | 📅 2018-06-14 - Open Source Rootzone Monitoring, API and open source hat for the RaspberryPi.
 * [Smart Farming Thingsboard](https://github.com/arifulmrislam/Smart-farming-dashboard-with-ThingsBoard) ⭐ 7 | 🐛 0 | 📅 2022-05-05 - a demo smart farming project using ThingsBoard to collect sensor data and display it on real-time agricultural dashboards.
@@ -202,18 +202,18 @@ Country and location-specific reference data for markets, land records, and grow
 
 Software for moving food beyond the farm gate: farmer marketplaces, food co-ops, community-supported agriculture (CSA) administration and food rescue.
 
-* [Open Food Network](https://github.com/openfoodfoundation/openfoodnetwork) ⭐ 1,305 | 🐛 639 | 🌐 Ruby | 📅 2026-11-27 - Online marketplace for farmers and food hubs to sell directly to eaters.
-* [Foodsoft](https://github.com/foodcoops/foodsoft) ⭐ 361 | 🐛 278 | 🌐 Ruby | 📅 2026-11-27 - Ordering, accounting and member management for non-profit food co-ops.
-* [FoodCoopShop](https://github.com/foodcoopshop/foodcoopshop) ⭐ 124 | 🐛 86 | 🌐 PHP | 📅 2026-11-27 - Ordering and stock software for food co-ops and local farm shops.
+* [Open Food Network](https://github.com/openfoodfoundation/openfoodnetwork) ⭐ 1,307 | 🐛 639 | 🌐 Ruby | 📅 2026-11-27 - Online marketplace for farmers and food hubs to sell directly to eaters.
+* [Foodsoft](https://github.com/foodcoops/foodsoft) ⭐ 361 | 🐛 279 | 🌐 Ruby | 📅 2026-11-29 - Ordering, accounting and member management for non-profit food co-ops.
+* [FoodCoopShop](https://github.com/foodcoopshop/foodcoopshop) ⭐ 124 | 🐛 86 | 🌐 PHP | 📅 2026-11-29 - Ordering and stock software for food co-ops and local farm shops.
 * [Teikei](https://github.com/teikei/teikei) ⭐ 66 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-07 - Map platform connecting consumers with community-supported agriculture (CSA) farms.
-* [Juntagrico](https://github.com/juntagrico/juntagrico) ⭐ 55 | 🐛 71 | 🌐 Python | 📅 2026-11-28 - Management platform for community-supported agriculture: memberships, shares, deliveries and work shifts.
+* [Juntagrico](https://github.com/juntagrico/juntagrico) ⭐ 55 | 🐛 71 | 🌐 Python | 📅 2026-11-29 - Management platform for community-supported agriculture: memberships, shares, deliveries and work shifts.
 * [OpenOlitor](https://github.com/OpenOlitor/openolitor-server) ⭐ 19 | 🐛 22 | 🌐 Scala | 📅 2026-11-22 - Administration software for community-supported agriculture initiatives.
 * [foodsharing](https://gitlab.com/foodsharing-dev/foodsharing) - Platform behind foodsharing.de, coordinating volunteers who rescue surplus food.
 * [Karrot](https://codeberg.org/karrot/karrot-frontend) - Organising tool for grassroots groups that save and share food.
 
 ## Remote Sensing and Imagery
 
-* [OpenDroneMap](https://github.com/OpenDroneMap/ODM) ⭐ 6,648 | 🐛 128 | 🌐 Python | 📅 2026-11-27 - Drone image processing into orthomosaics, elevation models and plant health maps.
+* [OpenDroneMap](https://github.com/OpenDroneMap/ODM) ⭐ 6,653 | 🐛 128 | 🌐 Python | 📅 2026-11-27 - Drone image processing into orthomosaics, elevation models and plant health maps.
 * [WebODM](https://github.com/WebODM/WebODM) ⭐ 4,298 | 🐛 40 | 🌐 Python | 📅 2026-11-28 - Web interface for processing and sharing OpenDroneMap drone surveys.
 * [Raster Vision](https://github.com/azavea/raster-vision) ⭐ 2,247 | 🐛 45 | 🌐 Python | 📅 2026-06-04 - Deep learning for aerial/satellite imagery.
 * [Awesome Sentinel](https://github.com/kr-stn/awesome-sentinel) ⭐ 586 | 🐛 5 | 📅 2025-02-20 - A curated list of awesome tools, tutorials and APIs related to data from the Copernicus Sentinel Satellites.
@@ -229,4 +229,4 @@ To the extent possible under law, [Bryce Johnston](https://github.com/brycejohns
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
